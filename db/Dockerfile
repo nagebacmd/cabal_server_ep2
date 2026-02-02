@@ -1,6 +1,7 @@
 FROM mcr.microsoft.com/mssql/server:2019-latest
 
 USER root
+ENV ACCEPT_EULA=Y
 
 COPY ./backup /var/opt/mssql/backup
 COPY ./restoredb.sh restoredb.sh
